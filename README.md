@@ -4,6 +4,17 @@ Sistema de Análise de Consumo de Energia em C (Projeto 2 de Algoritmos e Progra
 
 O programa carrega leituras de consumo (`leituras.txt`) e o cadastro de unidades (`unidades.csv`) em arrays paralelos (sem `struct`) e oferece um menu para listar leituras ordenadas por ID (5 algoritmos), buscar leitura por ID (linear ou binária), calcular o consumo de uma unidade, o consumo de um período e a unidade de maior consumo.
 
+Repositório: https://github.com/Nic-Soares/kwatch
+
+## Entrega (Moodle)
+
+Arquivos soltos, sem pastas: `main.c`, `analise.c`, `busca.c`, `carga.c`, `organizacao.c`, `kwatch.h`, `leituras.txt`, `unidades.csv` e este `README.md`. Na mesma pasta:
+
+```
+gcc -o main.exe *.c
+main.exe
+```
+
 ## Como compilar e executar
 
 O programa abre `leituras.txt` e `unidades.csv` **da pasta onde ele é executado**. Por isso os comandos abaixo entram numa pasta de dados de teste antes de rodar.
